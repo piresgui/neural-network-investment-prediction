@@ -1,0 +1,8 @@
+{"level": 2, "use": "office", "core": "pendências (lembretes de e-mail/Pipedrive) a fazer, próximo evento, status das automações ⚙ ✓/✗", "asked": "prettier, more useful; follow Pipedrive, email and calendar together", "theme": false, "build": "meeting",
+"things": ["mesa de controle", "painel de voo", "carimbo de protocolo", "semáforo", "etiqueta de pasta", "linha do tempo"],
+"ideas": [
+{"name": "Mesa de controle", "body": "fundo azul-noite, 3 contadores no topo (pendências, eventos, automações) com faixa colorida", "holds": "contadores = totais do dia; abaixo lista do que vem", "detail": "sem descrições", "own": false, "ground": "#F4F6FB #1B2A4A #3B6FF5 #E8833A, dark #0E1424", "type": "default", "rows": "barra de cor + hora + título 2 linhas", "fit": 5},
+{"name": "Etiqueta de pasta", "body": "abas coloridas por tipo como pastas de protocolo", "holds": "aba = tipo, texto = título", "detail": "sem contagem de automações", "own": false, "ground": "#FFFFFF #F2E9DA #2F6B4F, dark #141816", "type": "default", "rows": "aba à esquerda", "fit": 3},
+{"name": "Linha do tempo", "body": "trilho vertical com pontos por hora, agora marcado", "holds": "posição = hora", "detail": "sem pendências atrasadas separadas", "own": false, "ground": "#FFFFFF #EEF1F6 #5B4BDB, dark #12121A", "type": "rounded", "rows": "ponto no trilho + título", "fit": 3},
+{"name": "Cartão limpo", "body": "cartão branco, tinta e cinza, um azul para ícones", "holds": "número de pendências grande, lista abaixo", "detail": "nada decorativo", "own": false, "ground": "#FFFFFF #F2F3F5 #2563EB, dark #111214", "type": "default", "rows": "hora cinza + título", "fit": 4, "calm": true}
+]}

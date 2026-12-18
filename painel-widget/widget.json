@@ -1,0 +1,42 @@
+{
+ "skill": "070e2f67.57d0dc88",
+ "harness": "1.1",
+ "name": "Painel do Dia",
+ "prompt": "Um widget mais útil e bonito para acompanhar o dia pelo Google Calendar: os lembretes (alertas de e-mail e Pipedrive que viram eventos 'Lembrar:'), os próximos eventos da agenda e o status das automações (eventos '⚙ NOME · ✓/✗').",
+ "look": {
+  "level": 2,
+  "style": "Cartão limpo",
+  "idea": "Quantas pendências hoje, o que vem e automações",
+  "hero": "Número de pendências de hoje",
+  "archetype": "color-coded list",
+  "palette": "white card, blue events, amber reminders, green/red runs",
+  "type": "default, hero 28, rows 15 over 13"
+ },
+ "hosts": [
+  "www.google.com",
+  "meet.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Calendar",
+  "tools": [
+   "list_events"
+  ],
+  "reads": [
+   "list_events"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 10
+  }
+ ]
+}
